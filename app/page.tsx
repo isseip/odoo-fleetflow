@@ -157,6 +157,16 @@ export default function LoginPage() {
                       )}
                     </button>
                   </div>
+                  {/* ---- FORGOT PASSWORD LINK ---- */}
+                  <div className="mt-1 text-right">
+                    <button
+                      type="button"
+                      onClick={() => router.push("/forgot-password")}
+                      className="text-xs text-muted-foreground hover:text-primary underline-offset-4 hover:underline transition-colors"
+                    >
+                      Forgot password?
+                    </button>
+                  </div>
                 </div>
                 <Button type="submit" disabled={loading}>
                   {loading ? "Signing in..." : "Sign In"}
